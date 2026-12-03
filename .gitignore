@@ -31,3 +31,8 @@ Thumbs.db
 
 # Temporary files
 *.log
+
+
+# Customer datasets
+data/raw/*.csv
+data/processed/*.csv
