@@ -30,3 +30,18 @@
 
 ## 7. Business Recommendations
 - What could the company do to reduce churn?
+
+
+# Exploratory Data Analysis — Key Findings
+
+## 1. Contract Type and Churn
+Customers with month-to-month contracts have the highest churn rate compared with customers on one-year or two-year contracts.
+
+## 2. Customer Tenure and Churn
+Customers with shorter tenure are more likely to churn. This suggests that newer customers may be at greater risk of leaving the service.
+
+## 3. Monthly Charges and Churn
+Customers with higher monthly charges appear more likely to churn than customers with lower monthly charges.
+
+## Conclusion
+The EDA suggests that contract type, customer tenure, and monthly charges are important factors associated with customer churn. These findings will help guide the data preprocessing and machine learning stages.
