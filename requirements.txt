@@ -1,5 +1,8 @@
-Pandas
-matplotlib
-seaborn
+pandas
 scikit-learn
 joblib
+xgboost
+matplotlib
+seaborn
+streamlit
+pytest==8.3.5
